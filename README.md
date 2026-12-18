@@ -34,9 +34,6 @@ I'm Luana Silva!
 </p>
 
 
-
-<p> Also known as <b><em>ShyBlueMoon</em></b>, I'm a dev student.</p>
-
 <p>
 <ul>
   <li> 👀 I’m interested in Android development.</li>
